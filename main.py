@@ -1,6 +1,13 @@
-def main():
-    print("Hello from simple-blog-api!")
+from fastapi import FastAPI
 
 
-if __name__ == "__main__":
-    main()
+app = FastAPI(
+    title="Simple Blog API",
+    description="A simple API for a blogging platform",
+    version="1.0.0",
+)
+
+
+@app.get("/")
+async def read_root():
+    return {"message": "Hello, World!"}
