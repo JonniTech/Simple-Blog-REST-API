@@ -1,0 +1,15 @@
+[project]
+name = "simple-blog-api"
+version = "0.1.0"
+description = "A simple blog API built with FastAPI and Tortoise ORM"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aerich>=0.9.2",
+    "fastapi>=0.122.0",
+    "passlib[bcrypt]>=1.7.4",
+    "pyjwt>=2.10.1",
+    "python-dotenv>=1.2.1",
+    "tortoise-orm>=0.25.1",
+    "uvicorn>=0.38.0",
+]
